@@ -1,4 +1,5 @@
 
+
 import torch.nn as nn
 
 from torchvision import models
@@ -7,12 +8,13 @@ from torchvision.models import ResNet18_Weights
 from src.config import NUM_CLASSES
 
 
-def build_model():
+def build_model(pretrained=True):
 
-    # Load ResNet18 with pretrained ImageNet weights
-    model = models.resnet18(
-        weights=ResNet18_Weights.DEFAULT
-    )
+    # Use pretrained ImageNet weights during training.
+    # During inference, load weights from the trained checkpoint instead.
+    weights = ResNet18_Weights.DEFAULT if pretrained else None
+
+    model = models.resnet18(weights=weights)
 
     # Freeze all pretrained parameters
     for parameter in model.parameters():
@@ -22,10 +24,9 @@ def build_model():
     for parameter in model.layer4.parameters():
         parameter.requires_grad = True
 
-    # Get the number of inputs to the final layer
+    # Replace the original 1000-class ImageNet layer
     input_features = model.fc.in_features
 
-    # Replace the original 1000-class ImageNet layer
     model.fc = nn.Linear(
         input_features,
         NUM_CLASSES
