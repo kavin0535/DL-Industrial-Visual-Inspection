@@ -1,0 +1,56 @@
+
+MX01 - INDUSTRIAL VISUAL INSPECTION
+FINAL MODEL EVALUATION REPORT
+========================================
+
+Model: ResNet18 Transfer Learning
+Evaluation device: CPU
+Test images: 715
+Evaluation threshold: 0.50
+
+CLASSIFICATION METRICS
+----------------------------------------
+Accuracy:          0.9958
+Defect Precision:  1.0000
+Defect Recall:     0.9934
+Defect F1-score:   0.9967
+ROC-AUC:           0.9998
+Average Precision: 0.9999
+
+CONFUSION MATRIX COUNTS
+----------------------------------------
+True Positives:  450
+False Negatives: 3
+False Positives: 0
+True Negatives:  262
+
+BUSINESS INTERPRETATION
+----------------------------------------
+The model identifies defective products using
+a defective-probability threshold of
+0.50.
+
+False negatives represent defective products
+incorrectly classified as non-defective.
+
+False positives represent non-defective products
+incorrectly classified as defective.
+
+In industrial inspection, false negatives are
+particularly important because defective products
+may pass inspection.
+
+LIMITATIONS
+----------------------------------------
+These results measure performance on this
+particular test dataset.
+
+They do not establish performance on all
+factories, cameras, lighting conditions,
+or product types.
+
+Grad-CAM visualizations indicate model attention
+and are not verified defect segmentation masks.
+
+========================================
+End of report

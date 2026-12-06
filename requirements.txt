@@ -1,0 +1,27 @@
+# MX01 - Industrial Visual Inspection
+# Verified environment: Python 3.10.11 (Windows, CPU)
+
+# Deep learning
+torch==2.6.0
+torchvision==0.21.0
+
+# Image processing
+numpy==1.26.4
+Pillow==11.0.0
+opencv-python==4.10.0.84
+
+# Data handling
+pandas==2.2.3
+
+# Machine learning
+scikit-learn==1.5.2
+
+# Visualization
+matplotlib==3.9.3
+altair==5.5.0
+
+# Dashboard
+streamlit==1.41.1
+
+# Utilities
+tqdm==4.67.1

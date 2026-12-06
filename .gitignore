@@ -1,0 +1,68 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dataset files
+data/raw/*
+data/processed/*
+data/sample_images/*
+
+# Model checkpoints
+models/*.pth
+models/*.pt
+models/*.onnx
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials
+kaggle.json
+.kaggle/
+
+# Temporary dashboard backup
+dashboard/app_original_backup.py
+
+# Generated outputs: exclude by default
+outputs/*
+
+# Preserve evaluation plots
+!outputs/plots/
+outputs/plots/*
+!outputs/plots/*.png
+
+# Preserve selected reports
+!outputs/reports/
+outputs/reports/*
+!outputs/reports/*.txt
+!outputs/reports/*.md
+!outputs/reports/*.csv
+
+# Exclude the very large duplicate-pair report
+outputs/reports/near_duplicate_pairs.csv
+
+# Preserve a useful Grad-CAM example
+!outputs/heatmaps/
+outputs/heatmaps/*
+!outputs/heatmaps/gradcam_result.png
+
+# Large or internal audit outputs
+outputs/reports/exact_duplicate_pairs.csv
+outputs/reports/dataset_metadata.csv
+outputs/reports/dataset_split_manifest.csv
+
+# Unnecessary generated diagram duplicate
+docs/mermaid-diagram.png

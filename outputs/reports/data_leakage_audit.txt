@@ -1,0 +1,39 @@
+
+MX01 - INDUSTRIAL VISUAL INSPECTION
+DATA LEAKAGE AUDIT
+========================================
+
+Total images processed: 7348
+
+Images by split:
+Train: 5638
+Validation: 995
+Test: 715
+
+EXACT DUPLICATE CHECK
+----------------------------------------
+Exact duplicate pairs across splits: 64
+
+NEAR DUPLICATE CHECK
+----------------------------------------
+Perceptual hash distance threshold: 6
+Near duplicate pairs across splits: 14814
+
+INTERPRETATION
+----------------------------------------
+Exact duplicate pairs indicate identical file
+contents occurring in different dataset splits.
+
+Near duplicate pairs indicate visually similar
+images based on perceptual hash distance.
+
+Near duplicate matches are candidates for manual
+inspection. They do not automatically prove
+data leakage because different casting products
+may have similar visual appearances.
+
+A clean result from this audit also does not
+guarantee that no data leakage exists.
+
+========================================
+End of audit

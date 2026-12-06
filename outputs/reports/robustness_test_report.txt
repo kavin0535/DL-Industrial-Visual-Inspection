@@ -1,0 +1,65 @@
+MX01 - INDUSTRIAL VISUAL INSPECTION
+ROBUSTNESS TEST REPORT
+==================================================
+Test images: 715
+Evaluation threshold: 0.50
+
+RESULTS
+--------------------------------------------------
+Condition: original
+Accuracy: 0.9958
+Defect precision: 1.0000
+Defect recall: 0.9934
+Defect F1-score: 0.9967
+False negatives: 3
+False positives: 0
+
+Condition: low_brightness
+Accuracy: 0.8615
+Defect precision: 0.8207
+Defect recall: 1.0000
+Defect F1-score: 0.9015
+False negatives: 0
+False positives: 99
+
+Condition: high_brightness
+Accuracy: 0.4839
+Defect precision: 1.0000
+Defect recall: 0.1854
+Defect F1-score: 0.3128
+False negatives: 369
+False positives: 0
+
+Condition: low_contrast
+Accuracy: 0.9958
+Defect precision: 0.9934
+Defect recall: 1.0000
+Defect F1-score: 0.9967
+False negatives: 0
+False positives: 3
+
+Condition: gaussian_blur
+Accuracy: 0.9790
+Defect precision: 0.9720
+Defect recall: 0.9956
+Defect F1-score: 0.9836
+False negatives: 2
+False positives: 13
+
+Condition: gaussian_noise
+Accuracy: 0.3664
+Defect precision: 0.0000
+Defect recall: 0.0000
+Defect F1-score: 0.0000
+False negatives: 453
+False positives: 0
+
+LIMITATIONS
+--------------------------------------------------
+These are synthetic image transformations of the
+existing test set, not independent factory images.
+The results measure sensitivity to the selected
+transformations and do not establish real-world
+production performance.
+
+End of report

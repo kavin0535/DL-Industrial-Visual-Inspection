@@ -1,0 +1,2 @@
+evaluation_threshold,accuracy,defect_precision,defect_recall,defect_f1_score,roc_auc,average_precision
+0.5,0.9958041958041958,1.0,0.9933774834437086,0.9966777408637874,0.9998314881283387,0.9999058797893845

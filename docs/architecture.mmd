@@ -1,0 +1,36 @@
+﻿flowchart TD
+    A["Industrial Casting Dataset"] --> B["EDA and Data Preparation"]
+    B --> C["Train / Validation / Test Split"]
+    C --> D["ResNet18 Transfer Learning"]
+    D --> E["Model Evaluation"]
+    D --> F["best_resnet18.pth"]
+    E --> G["Evaluation Reports and Metrics"]
+
+    F --> H["Streamlit Dashboard"]
+    I["User Uploads Product Image"] --> H
+    H --> J["Image Preprocessing"]
+    J --> K["ResNet18 Inference"]
+    K --> L["Class Probabilities and Confidence"]
+    L --> M{"Confidence Threshold"}
+
+    M -->|High confidence| N{"Predicted Class"}
+    M -->|Low confidence| O["REVIEW"]
+    N -->|Non-defective| P["PASS"]
+    N -->|Defective| Q["FAIL"]
+
+    Q --> R["Grad-CAM Visualization"]
+    P --> S["Save Inspection Record"]
+    Q --> S
+    O --> S
+    R --> H
+
+    S --> T[("SQLite Inspection Database")]
+    T --> U["Inspection History"]
+    T --> V["Dashboard Analytics"]
+    T --> W["CSV Export"]
+
+    F --> Y["Threshold Analysis"]
+    F --> Z["Failure Analysis"]
+    F --> AA["Leakage Audit"]
+    F --> AB["Robustness Testing"]
+    G --> X["Model Performance and Reports"]
