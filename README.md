@@ -6,6 +6,16 @@ An end-to-end computer vision application that classifies industrial casting pro
 
 ---
 
+## 🚀 Live Demo
+
+Try the deployed AI-powered industrial inspection application:
+
+**[Launch MX01 – Industrial Visual Inspection](https://dl-industrial-visual-inspection-m7p8yimktvvaz6igqrbqrl.streamlit.app/)**
+
+Explore image-based defect detection, model confidence, Grad-CAM visualizations, and inspection analytics.
+
+
+
 ## 1. Problem Statement
 
 Manual visual inspection in manufacturing can be time-consuming and may produce inconsistent results. Detecting casting defects accurately is important for maintaining product quality and reducing the risk of defective products reaching customers.
